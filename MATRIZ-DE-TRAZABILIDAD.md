@@ -8,7 +8,7 @@ Completa la columna <strong>URL del Issue</strong> una vez que crees cada HU com
 
 ID Requerimiento | Descripción del Requerimiento | ID Historia de Usuario 
 -- | -- | -- 
-RF-01 | Registro con teléfono o Gmail y contraseña | ([HU-01[https://github.com/Valery-Rosero/TonsKhe/issues/1])  
+RF-01 | Registro con teléfono o Gmail y contraseña | [HU-01](https://github.com/Valery-Rosero/TonsKhe/issues/1)  
 RF-02 | Inicio de sesión con credenciales registradas | HU-02 
 RF-03 | Recuperación de contraseña por correo o SMS | HU-03 
 RF-04 | Edición de perfil (nombre y foto) | HU-04 
